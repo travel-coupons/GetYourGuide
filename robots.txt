@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://travel-coupons.github.io/getyourguide/sitemap.xml
-Sitemap: https://travel-coupons.github.io/getyourguide/sitemap.txt
+Sitemap: https://travel-coupons.github.io/GetYourGuide/sitemap.xml
+Sitemap: https://travel-coupons.github.io/GetYourGuide/sitemap.txt
