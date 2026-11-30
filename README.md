@@ -1,2 +1,5 @@
-# GetYourGuide
-GetYourGuide Promo Codes, Travel Coupons &amp; Discounts up to 50% – Explore sightseeing tours, attraction tickets, excursions and travel deals worldwide.
+# Travel Coupons – GetYourGuide
+
+https://travel-coupons.github.io/getyourguide/
+
+Upload all files to the repository root and enable GitHub Pages. Discounts are conditional; affiliate links retained.
